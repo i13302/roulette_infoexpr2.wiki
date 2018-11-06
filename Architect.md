@@ -17,9 +17,6 @@
 * 複数掛けなし(将来的には，アリにする)
 
 ```java=.
-//private int red_Num[18]=1,3,...36; // 赤色
-//private int blk_Num[18]=2,4,...36; // 黒
-//private int grn_Num[2]=0,00;       // 緑
 private Number numbers[18+18+2];
 public void setAddress(void){// テーブルにコインを置く
     clickevent(coin);
