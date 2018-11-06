@@ -9,7 +9,7 @@
 * 線の上には掛けない
 
 ## Class 設計
-### Table
+### Table (竹原)
 * アニメーション
 * GUI
 * コインを置く
@@ -28,17 +28,17 @@ public void setAddress(void){// テーブルにコインを置く
 * 支払い
 * 支払い,徴収計算
 
-### Wallet
+### Wallet (飯國)
 * プレイヤー、胴元の所持金
 * 破産flag
 
-### Roulette
+### Roulette (竹原)
 * 乱数発生
 
-### Ball
+### Ball (竹原)
 * アニメーション
 
-### Player
+### Player (飯國)
 * メンバにWalletを持つ
 * 掛ける場所と金額の設定
 * 払い戻しを受け取る
@@ -75,7 +75,7 @@ public Color getColor();
 public string toString();
 ```
 
-### Progress
+### Progress (飯國)
 
 * ゲーム全体の進行を行う。
 * Mainメソッドはここ
