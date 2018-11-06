@@ -12,16 +12,9 @@
 ### Table (竹原)
 * アニメーション
 * GUI
-* コインを置く
-* どこにいくら置いたかを吐き出す
 * 複数掛けなし(将来的には，アリにする)
 
 ```java=.
-private Number numbers[18+18+2];
-public void setAddress(void){// テーブルにコインを置く
-    clickevent(coin);
-    clcikevent(address);
-}
 ```
 
 ### Payment (dayaman)
