@@ -3,6 +3,8 @@
 ## 参考文献
 * http://www.worldenjoycasino.com/?page_id=255
 * https://ja.wikipedia.org/wiki/ルーレット
+* http://www.takana.info/java/ (Java Applet)
+    * <a href="./Roulette.zip">Roulette.zip</a>
 
 ## Original Rule
 * 掛け金がなくなるか，胴元の破産で終了
