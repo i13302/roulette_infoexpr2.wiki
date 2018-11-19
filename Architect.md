@@ -118,10 +118,13 @@ public void main(int argc,String str){
 
 ## 役割分担
 ### GUNI
-昼寝
+Progress
+Payment
+Player
+コードレビュー
 
 ### TAKE
-夕飯係兼コーディング
+Table, Infomation, Ball, Roulette, NumbersTableのfix
 
 ### だやま
 広報
