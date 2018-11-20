@@ -12,7 +12,7 @@
 * 0,00,1~36に賭けることができる．ただし，内部データ上は，0~37を用意し，37を00とする．
 
 ## Class 設計
-### Table (竹原)
+### Table
 * アニメーション
 * GUI
 * 複数掛けなし(将来的には，アリにする)
@@ -38,17 +38,17 @@
 * 支払い
 * 支払い,徴収計算
 
-### Wallet (飯國)
+### Wallet
 * プレイヤー、胴元の所持金
 * 破産flag
 
-### Roulette (竹原)
+### Roulette
 * 乱数発生
 
-### Ball (竹原)
+### Ball
 * アニメーション
 
-### Player (飯國)
+### Player
 * メンバにWalletを持つ
 * 掛ける場所と金額の設定
 * 払い戻しを受け取る
@@ -75,7 +75,7 @@ public int payCoin(){
 }
 ```
 
-### Number(dayaman)
+### Number
 
 #### Member
 ```java=
@@ -85,7 +85,7 @@ public Color getColor();
 public string toString();
 ```
 
-### Progress (飯國)
+### Progress
 
 * ゲーム全体の進行を行う。
 * Mainメソッドはここ
