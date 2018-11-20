@@ -34,7 +34,7 @@
 |45|RED|
 |46|BLACK|
 
-### Payment (dayaman)
+### Payment
 * 支払い
 * 支払い,徴収計算
 
@@ -117,16 +117,16 @@ public void main(int argc,String str){
 
 
 ## 役割分担
-### GUNI
+### 
 Progress
 Payment
 Player
 コードレビュー
 
-### TAKE
+###   
 Table, Infomation, Ball, Roulette, NumbersTableのfix
 
-### だやま
+###   
 広報
 Payment
 Number
